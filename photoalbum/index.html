@@ -13,33 +13,24 @@
 </head>
 <body>
   <h1>PhotoAlbum 隱私權政策</h1>
-  <p class="meta">最後更新日期：2026 年 12 月 20 日 ｜ 開發者：Henryliu880922</p>
+  <p class="meta">最後更新日期：2026 年 12 月 22 日 ｜ 開發者：Henryliu880922</p>
 
   <h2>1. 資料收集與使用方式</h2>
-  <p><strong>PhotoAlbum</strong>（以下簡稱「本應用程式」）為純本機相簿瀏覽與管理工具。本應用程式<strong>不會</strong>收集您的照片、影片、相簿結構或任何個人識別資訊，也不會將其上傳至開發者或任何第三方伺服器。所有媒體讀取、縮圖快取、排序與人臉偵測運算均在您的裝置本機執行。</p>
+  <p><strong>PhotoAlbum</strong>（以下簡稱「本應用程式」）為純本機相簿瀏覽與管理工具。本應用程式<strong>不會</strong>收集您的照片、影片、相簿結構或任何個人識別資訊，也不會將其上傳至開發者或任何第三方伺服器。所有媒體讀取、縮圖快取與排序操作均完全在您的裝置本機執行。</p>
 
-  <h2>2. 人臉置中功能（選用，預設關閉）</h2>
-  <p>開啟「人臉置中」後，本應用程式會在您的裝置上分析照片中人臉的位置，讓縮圖與輪播畫面以人臉為中心。</p>
-  <ul>
-    <li><strong>標準模式</strong>：使用 Android 系統內建的人臉偵測，完全在裝置本機運算。</li>
-    <li><strong>加強模式</strong>：使用 Google Play 服務提供的 Google ML Kit 人臉偵測。偵測同樣在裝置本機完成，辨識模型由 Google Play 服務下載與管理。</li>
-    <li>兩種模式都<strong>不會</strong>上傳照片或人臉影像，也<strong>不會</strong>辨識人臉身分或建立臉部特徵資料；本應用程式只在裝置中保存人臉位置座標，用於畫面置中。</li>
-  </ul>
-
-  <h2>3. 裝置權限說明</h2>
+  <h2>2. 裝置權限說明</h2>
   <ul>
     <li><strong>讀取媒體 / 儲存空間權限（READ_MEDIA_IMAGES / READ_MEDIA_VISUAL_USER_SELECTED / READ_EXTERNAL_STORAGE）</strong>：僅用於在應用程式內顯示、瀏覽及管理您裝置中的本機照片與相簿（包含您只授權部分照片的情況）。</li>
-    <li><strong>查看網路狀態（ACCESS_NETWORK_STATE）</strong>：由 Google ML Kit 元件使用，只能得知裝置目前是否有網路連線，<strong>無法</strong>連上網路。本應用程式未要求網際網路權限（INTERNET），本身無法連網傳送任何資料。</li>
+    <li><strong>網路權限</strong>：本應用程式不要求任何網路相關權限（包含 INTERNET 與 ACCESS_NETWORK_STATE），無法連網傳送任何資料。</li>
   </ul>
 
-  <h2>4. 第三方服務</h2>
+  <h2>3. 第三方服務</h2>
   <p>本應用程式不內嵌任何廣告 SDK 或使用者行為追蹤分析工具。透過 Google Play 發布之版本，依循 Google Play 服務條款處理基本應用程式分發與授權驗證。</p>
-  <p><strong>Google ML Kit</strong>：僅在開啟人臉置中並選擇「加強模式」時使用。依 Google 說明，ML Kit 可能為診斷與使用分析目的收集裝置資訊（如型號、系統版本）、應用程式資訊、效能數據、事件類型、錯誤代碼及裝置或安裝識別碼，傳輸時以 HTTPS 加密，且不會轉交第三方；這些資料<strong>不包含</strong>照片或人臉影像。相關處理受 <a href="https://policies.google.com/privacy">Google 隱私權政策</a>規範，詳見 <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit 資料揭露說明</a>。</p>
 
-  <h2>5. 資料安全與刪除</h2>
-  <p>本應用程式產生的資料（設定、縮圖快取與人臉位置快取）皆儲存於您的本機裝置，清除應用程式儲存空間或解除安裝本應用程式即可完全移除。Google Play 服務所管理的 ML Kit 辨識模型及診斷資料，依 Google 的政策處理。</p>
+  <h2>4. 資料安全與刪除</h2>
+  <p>本應用程式產生的資料（設定與縮圖快取）皆儲存於您的本機裝置，清除應用程式儲存空間或解除安裝本應用程式即可完全移除。舊版本留下的人臉位置快取，會在更新後自動刪除。</p>
 
-  <h2>6. 聯絡方式</h2>
+  <h2>5. 聯絡方式</h2>
   <p>若對本隱私權政策有任何疑問，請透過電子郵件或 GitHub 專案頁面聯繫開發者：</p>
   <ul>
     <li>電子郵件：<a href="mailto:es13463077@outlook.com">es13463077@outlook.com</a></li>
@@ -49,33 +40,24 @@
   <hr />
 
   <h1>Privacy Policy for PhotoAlbum</h1>
-  <p class="meta">Last Updated: December 20, 2026 | Developer: Henryliu880922</p>
+  <p class="meta">Last Updated: December 22, 2026 | Developer: Henryliu880922</p>
 
   <h2>1. Information Collection and Use</h2>
-  <p><strong>PhotoAlbum</strong> ("the App") is an offline-first local photo gallery utility. The App does <strong>not</strong> upload, collect, or transmit your photos, videos, or personally identifiable information to the developer or any third-party servers. All media browsing, indexing, caching, and face detection are processed locally on your device.</p>
+  <p><strong>PhotoAlbum</strong> ("the App") is an offline-first local photo gallery utility. The App does <strong>not</strong> upload, collect, or transmit your photos, videos, or personally identifiable information to the developer or any third-party servers. All media browsing, indexing, and caching occur strictly locally on your device.</p>
 
-  <h2>2. Face Centering (Optional, Off by Default)</h2>
-  <p>When "Face centering" is turned on, the App analyses where faces appear in your photos on your device, so thumbnails and the slideshow stay centred on them.</p>
-  <ul>
-    <li><strong>Standard mode</strong>: uses the face detection built into Android and runs entirely on your device.</li>
-    <li><strong>Enhanced mode</strong>: uses Google ML Kit face detection provided by Google Play services. Detection also runs on your device; the model is downloaded and managed by Google Play services.</li>
-    <li>Neither mode uploads photos or face images, identifies who a person is, or creates facial recognition data. The App only stores face position coordinates on your device to centre the display.</li>
-  </ul>
-
-  <h2>3. App Permissions</h2>
+  <h2>2. App Permissions</h2>
   <ul>
     <li><strong>Media / Storage Access (READ_MEDIA_IMAGES / READ_MEDIA_VISUAL_USER_SELECTED / READ_EXTERNAL_STORAGE)</strong>: Used solely to display, organize, and manage local photos stored on your device, including when you grant access to selected photos only.</li>
-    <li><strong>View network connections (ACCESS_NETWORK_STATE)</strong>: Used by the Google ML Kit component to check whether the device is connected. It does <strong>not</strong> allow internet access. The App does not request the INTERNET permission and cannot send data over the network itself.</li>
+    <li><strong>Network access</strong>: The App does not request any network-related permission (including INTERNET and ACCESS_NETWORK_STATE) and cannot send data over the network.</li>
   </ul>
 
-  <h2>4. Third-Party Services</h2>
+  <h2>3. Third-Party Services</h2>
   <p>The App does not integrate third-party advertising networks or behavioral analytics trackers. Distribution via Google Play is subject to standard Google Play Services terms.</p>
-  <p><strong>Google ML Kit</strong>: Used only when Face centering is on and Enhanced mode is selected. According to Google, ML Kit may collect device information (such as model and OS version), app information, performance metrics, event types, error codes, and device or installation identifiers for diagnostics and usage analytics. This data is encrypted in transit using HTTPS, is not transferred to third parties, and does <strong>not</strong> include photos or face images. It is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>; see the <a href="https://developers.google.com/ml-kit/android-data-disclosure">ML Kit data disclosure</a> for details.</p>
 
-  <h2>5. Data Retention and Deletion</h2>
-  <p>Data created by the App (settings, thumbnail cache, and face position cache) is stored locally on your device and can be completely removed by clearing app storage or uninstalling the App. ML Kit models and diagnostic data managed by Google Play services are handled under Google's policies.</p>
+  <h2>4. Data Retention and Deletion</h2>
+  <p>Data created by the App (settings and thumbnail cache) is stored locally on your device and can be completely removed by clearing app storage or uninstalling the App. Face position cache left by earlier versions is deleted automatically after updating.</p>
 
-  <h2>6. Contact Us</h2>
+  <h2>5. Contact Us</h2>
   <p>If you have any questions regarding this Privacy Policy, please contact the developer via email or GitHub:</p>
   <ul>
     <li>Email: <a href="mailto:es13463077@outlook.com">es13463077@outlook.com</a></li>
